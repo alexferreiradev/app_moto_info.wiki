@@ -29,7 +29,7 @@ Tipo de pagamento (Opcional): Cartão, dinheiro, sodexo. Pode ser adicionado out
 + Home 
 + Cadastro de abastecimento
 + Histórico de abastecimento
-+ Relatório de gasto com combustível [[link|'Requisitos da versao 1.0'/#relatórios]]
++ Relatório de gasto com combustível [[link|Requisitos-da-versao-1.0#relatórios]]
 
 ### Home
 Usuário poderá ver informações do último abastecimento. Poderá abrir cadastro de abastecimento e relatórios. As informações do abastecimento serão: total pago, km/L, Data e posto. Caso não tenha dados (dois abastecimentos) para calcular km/L, ocultar informação. Caso não tenha nenhum abastecimento, mostrar botão para adicionar um abastecimento e mensagem não há abastecimentos cadastrados.
