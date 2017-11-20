@@ -22,7 +22,7 @@
 Tipo de pagamento (Opcional): Cartão, dinheiro, sodexo. Pode ser adicionado outras opções
 
 ## Telas
-+ Home
++ Home [[link|#Relatórios]]
 + Cadastro de abastecimento
 + Histórico de abastecimento
 + Relatório de gasto com combustível
