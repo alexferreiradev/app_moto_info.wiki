@@ -1,3 +1,3 @@
 Welcome to the app_moto_info wiki!
 
-Os requisitos deste projeto estão nesta [[página|Requisitos]]:
+Os requisitos para versão 1.0 deste projeto estão nesta [[página|Requisitos]].
